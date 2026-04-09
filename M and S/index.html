@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>M&S Hiring Platform</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Serif+Display:ital@0;1&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="hero">
+        <p class="eyebrow">Marks & Spencer Hiring Platform</p>
+        <h1>Front end is now started.</h1>
+        <p class="hero-copy">
+          A polished starter interface for the recruitment system, ready to connect
+          with the backend API and grow into candidate and recruiter workflows.
+        </p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="#status">Check API status</a>
+          <a class="button button-secondary" href="#preview">View modules</a>
+        </div>
+      </header>
+
+      <main class="layout">
+        <section class="panel panel-status" id="status">
+          <div class="panel-heading">
+            <p class="section-label">System status</p>
+            <h2>Backend connection</h2>
+          </div>
+          <p class="panel-copy">
+            This panel checks the Express backend health route and the auth route you
+            started on the server.
+          </p>
+          <div class="status-grid">
+            <article class="status-card">
+              <p class="card-label">Health API</p>
+              <p class="card-value" id="health-status">Waiting...</p>
+              <p class="card-meta" id="health-message">No request sent yet.</p>
+            </article>
+            <article class="status-card">
+              <p class="card-label">Auth API</p>
+              <p class="card-value" id="auth-status">Waiting...</p>
+              <p class="card-meta" id="auth-message">No request sent yet.</p>
+            </article>
+          </div>
+          <button class="button button-primary" id="refresh-button" type="button">
+            Refresh status
+          </button>
+        </section>
+
+        <section class="panel panel-preview" id="preview">
+          <div class="panel-heading">
+            <p class="section-label">Current frontend</p>
+            <h2>What is ready on this side</h2>
+          </div>
+          <div class="feature-list">
+            <article class="feature-card">
+              <h3>Landing section</h3>
+              <p>
+                A responsive homepage with a defined visual style instead of an empty
+                placeholder.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>API connectivity</h3>
+              <p>
+                JavaScript fetches the backend health route and auth route so we can
+                confirm both sides are talking.
+              </p>
+            </article>
+            <article class="feature-card">
+              <h3>Next-ready structure</h3>
+              <p>
+                The layout can grow into login, recruiter dashboard, and candidate
+                application forms next.
+              </p>
+            </article>
+          </div>
+        </section>
+      </main>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>

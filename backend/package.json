@@ -1,0 +1,31 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "M&S Hiring Platform backend",
+  "main": "server.js",
+  "scripts": {
+    "db:start": "echo MongoDB should already be running. Set MONGODB_URI in backend/.env.",
+    "dev": "node server.js",
+    "start": "node server.js",
+    "seed": "node scripts/seed.js",
+    "seed:reset": "powershell -Command \"$env:SEED_CLEAR_EXISTING='true'; node scripts/seed.js\"",
+    "test": "node test/run-tests.js"
+  },
+  "keywords": [
+    "express",
+    "mongodb",
+    "jwt",
+    "hiring-platform"
+  ],
+  "author": "OpenAI Codex",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "cors": "^2.8.6",
+    "dotenv": "^17.3.1",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongodb": "^6.17.0"
+  }
+}

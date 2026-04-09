@@ -1,0 +1,63 @@
+{
+  "unauthenticatedAdminRedirect": {
+    "path": "/login",
+    "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nLogin\nRegister\n\nWELCOME BACK\n\nStep back into your hiring workflow.\n\nSign in to continue tracking applications, posting roles, or monitoring platform activity.\n\nACCOUNT ACCESS\n\nLogin\nEmail\nPassword\nLogin\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+  },
+  "recruiterLogin": {
+    "fill": {
+      "ok": true
+    },
+    "snap": {
+      "path": "/dashboard/recruiter",
+      "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nDashboard\nLogout\n\nRECRUITER\n\nCompanies, jobs, and candidates\nCreate company\nName\nWebsite\nLocation\nDescription\nSave company\nPost a job\nTitle\nCompany\nSelect company\nM&S Demo Company\nLocation\nEmployment type\nfull-time\npart-time\ncontract\ninternship\nremote\nDescription\nSalary min\nSalary max\nPublish job\nRecent applicants\nSenior Marketing Manager\n\nJob Seeker Demo\n\njobseeker@example.com\n\nStatus: applied\n\nChange status\nreviewing\nshortlisted\nrejected\nhired\nUpdate\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+    }
+  },
+  "recruiterDashboard": {
+    "path": "/dashboard/recruiter",
+    "hasCompany": true,
+    "hasApplicant": true,
+    "hasJobSection": true,
+    "hasAppliedStatus": true,
+    "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nDashboard\nLogout\n\nRECRUITER\n\nCompanies, jobs, and candidates\nCreate company\nName\nWebsite\nLocation\nDescription\nSave company\nPost a job\nTitle\nCompany\nSelect company\nM&S Demo Company\nLocation\nEmployment type\nfull-time\npart-time\ncontract\ninternship\nremote\nDescription\nSalary min\nSalary max\nPublish job\nRecent applicants\nSenior Marketing Manager\n\nJob Seeker Demo\n\njobseeker@example.com\n\nStatus: applied\n\nChange status\nreviewing\nshortlisted\nrejected\nhired\nUpdate\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+  },
+  "recruiterWrongRoleRedirect": {
+    "path": "/",
+    "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nDashboard\nLogout\n\nMARKETING AND SALES ONLY\n\nHire sharper for commercial teams.\n\nA focused hiring portal for job seekers, recruiters, and admins managing niche commercial hiring in one polished workflow.\n\nCreate account\nBrowse jobs\n3\nUser roles\n1\nFocused domain\n24/7\nHiring visibility\n\nPLATFORM FIT\n\nDesigned for niche recruiting teams\nDedicated dashboards by role\nJobs, applications, and platform oversight\nClean onboarding flow for new users\nCurated talent flow\n\nA simpler pipeline for sales and marketing teams without the noise of broad job boards.\n\nRole-aware experience\n\nJob seekers, recruiters, and admins each get their own focused dashboard and actions.\n\nFast hiring loop\n\nPost roles, review applicants, and track platform activity in one place.\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+  },
+  "recruiterLogout": {
+    "path": "/",
+    "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nLogin\nRegister\n\nMARKETING AND SALES ONLY\n\nHire sharper for commercial teams.\n\nA focused hiring portal for job seekers, recruiters, and admins managing niche commercial hiring in one polished workflow.\n\nCreate account\nBrowse jobs\n3\nUser roles\n1\nFocused domain\n24/7\nHiring visibility\n\nPLATFORM FIT\n\nDesigned for niche recruiting teams\nDedicated dashboards by role\nJobs, applications, and platform oversight\nClean onboarding flow for new users\nCurated talent flow\n\nA simpler pipeline for sales and marketing teams without the noise of broad job boards.\n\nRole-aware experience\n\nJob seekers, recruiters, and admins each get their own focused dashboard and actions.\n\nFast hiring loop\n\nPost roles, review applicants, and track platform activity in one place.\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+  },
+  "recruiterProtectedAfterLogout": {
+    "path": "/login",
+    "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nLogin\nRegister\n\nWELCOME BACK\n\nStep back into your hiring workflow.\n\nSign in to continue tracking applications, posting roles, or monitoring platform activity.\n\nACCOUNT ACCESS\n\nLogin\nEmail\nPassword\nLogin\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+  },
+  "jobSeekerLogin": {
+    "fill": {
+      "ok": true
+    },
+    "snap": {
+      "path": "/dashboard/job-seeker",
+      "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nDashboard\nLogout\n\nJOB SEEKER\n\nProfile and applications\nMy profile\nSkills\nExperience\nResume URL\nSave profile\nMy applications\nSenior Marketing Manager\n\nM&S Demo Company\n\nBengaluru\n\nStatus: applied\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+    }
+  },
+  "jobSeekerDashboard": {
+    "path": "/dashboard/job-seeker",
+    "hasProfile": false,
+    "hasExperience": false,
+    "hasApplication": true,
+    "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nDashboard\nLogout\n\nJOB SEEKER\n\nProfile and applications\nMy profile\nSkills\nExperience\nResume URL\nSave profile\nMy applications\nSenior Marketing Manager\n\nM&S Demo Company\n\nBengaluru\n\nStatus: applied\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+  },
+  "jobSeekerWrongRoleRedirect": {
+    "path": "/",
+    "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nDashboard\nLogout\n\nMARKETING AND SALES ONLY\n\nHire sharper for commercial teams.\n\nA focused hiring portal for job seekers, recruiters, and admins managing niche commercial hiring in one polished workflow.\n\nCreate account\nBrowse jobs\n3\nUser roles\n1\nFocused domain\n24/7\nHiring visibility\n\nPLATFORM FIT\n\nDesigned for niche recruiting teams\nDedicated dashboards by role\nJobs, applications, and platform oversight\nClean onboarding flow for new users\nCurated talent flow\n\nA simpler pipeline for sales and marketing teams without the noise of broad job boards.\n\nRole-aware experience\n\nJob seekers, recruiters, and admins each get their own focused dashboard and actions.\n\nFast hiring loop\n\nPost roles, review applicants, and track platform activity in one place.\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+  },
+  "jobSeekerLogout": {
+    "path": "/",
+    "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nLogin\nRegister\n\nMARKETING AND SALES ONLY\n\nHire sharper for commercial teams.\n\nA focused hiring portal for job seekers, recruiters, and admins managing niche commercial hiring in one polished workflow.\n\nCreate account\nBrowse jobs\n3\nUser roles\n1\nFocused domain\n24/7\nHiring visibility\n\nPLATFORM FIT\n\nDesigned for niche recruiting teams\nDedicated dashboards by role\nJobs, applications, and platform oversight\nClean onboarding flow for new users\nCurated talent flow\n\nA simpler pipeline for sales and marketing teams without the noise of broad job boards.\n\nRole-aware experience\n\nJob seekers, recruiters, and admins each get their own focused dashboard and actions.\n\nFast hiring loop\n\nPost roles, review applicants, and track platform activity in one place.\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+  },
+  "jobSeekerProtectedAfterLogout": {
+    "path": "/login",
+    "text": "M&S\nHiring Platform\nFocused hiring for marketing and sales teams\nJobs\nLogin\nRegister\n\nWELCOME BACK\n\nStep back into your hiring workflow.\n\nSign in to continue tracking applications, posting roles, or monitoring platform activity.\n\nACCOUNT ACCESS\n\nLogin\nEmail\nPassword\nLogin\n\nM&S Hiring Platform\n\nBuilt for focused recruiting, cleaner pipelines, and role-based access."
+  }
+}
